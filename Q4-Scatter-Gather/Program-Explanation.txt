@@ -1,0 +1,11 @@
+Q4 MPI Scatter Gather Program
+
+MPI.Init initializes the MPI environment.
+Rank identifies each process.
+Process 0 creates an array of 16 integers.
+Scatter distributes 4 integers to each process.
+Each process doubles its received integers.
+Gather collects all processed values at Process 0.
+MPI.Finalize ends the MPI environment.
+
+The program was tested using four processes.
