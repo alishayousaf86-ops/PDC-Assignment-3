@@ -1,0 +1,3 @@
+MPI Assignment Overview
+Parallel programming using MPJ Express.
+Includes IDE setup, cluster execution and MPI communication.
