@@ -1,1 +1,9 @@
-Q4 Scatter Gather program successfully executed using 4 processes. 
+MPJ Express 0.44 multicore execution.
+
+Number of processes: 4
+Input: Integers from 1 to 16
+Scatter: 4 integers distributed to each process.
+Processing: Each integer is doubled.
+Gather: Results collected at Process 0.
+
+Output: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32
