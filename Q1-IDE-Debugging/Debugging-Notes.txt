@@ -1,0 +1,7 @@
+Eclipse Debugging Notes
+
+Breakpoints pause program execution.
+Step Into enters a method.
+Step Over executes the current line.
+Step Return exits the current method.
+Variables can be inspected in Debug perspective.
