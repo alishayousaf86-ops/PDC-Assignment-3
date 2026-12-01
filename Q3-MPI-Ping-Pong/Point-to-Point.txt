@@ -1,0 +1,7 @@
+Point-to-Point Communication
+
+Point-to-point communication transfers data between two processes.
+Send is used to transmit data.
+Recv is used to receive data.
+Both processes use matching source, destination, and message tags.
+Ping-Pong demonstrates two-way communication.
