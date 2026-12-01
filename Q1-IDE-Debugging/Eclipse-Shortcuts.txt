@@ -1,0 +1,8 @@
+Useful Eclipse Shortcuts
+
+Ctrl + S saves the current file.
+Ctrl + Shift + S saves all files.
+Ctrl + Space provides code completion.
+Ctrl + F11 runs the last launched program.
+F11 starts debugging the last launched program.
+Ctrl + Shift + F formats the source code.
