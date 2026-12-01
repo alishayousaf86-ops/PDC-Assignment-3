@@ -1,0 +1,1 @@
+Q4 Scatter Gather program successfully executed using 4 processes. 
