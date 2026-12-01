@@ -1,0 +1,7 @@
+MPJ Express Daemon Administration
+
+Daemons manage parallel processes on cluster machines.
+The MPJ Express runtime starts and manages processes.
+All participating machines must have proper configuration.
+Network connectivity is required for cluster execution.
+Host information is used to identify cluster machines.
