@@ -1,0 +1,9 @@
+MPI Environment and Communicators
+
+MPI_Init starts the MPI environment.
+MPI_Finalize ends the MPI environment.
+MPI_COMM_WORLD is the default communicator.
+Rank identifies the process number.
+Size returns the total number of processes.
+Send transfers data between processes.
+Recv receives data from another process.
