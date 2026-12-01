@@ -1,0 +1,7 @@
+Native Compilation in MPJ Express
+
+Native MPI uses Java Native Interface JNI.
+JNI connects Java programs with native libraries.
+Native MPI requires platform-specific DLL files.
+Visual Studio can build native libraries.
+Java needs access to the required native library path.
