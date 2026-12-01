@@ -1,0 +1,8 @@
+MPJ Express Requirements
+
+Java Development Kit is required.
+MPJ Express must be downloaded and configured.
+The MPJ_HOME environment variable should point to MPJ Express.
+The PATH variable should include the MPJ Express bin folder.
+Java programs must include the MPJ library.
+The multicore device can run processes on one computer.
