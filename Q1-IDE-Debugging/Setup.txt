@@ -1,0 +1,1 @@
+Eclipse Java project and MPJ Express setup details. 
