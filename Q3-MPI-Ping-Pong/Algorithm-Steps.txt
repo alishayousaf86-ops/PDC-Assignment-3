@@ -1,0 +1,10 @@
+Ping Pong Algorithm
+
+1. Initialize the MPI environment.
+2. Get the rank of each process.
+3. Process 0 sends a number to Process 1.
+4. Process 1 receives and increments the number.
+5. Process 1 sends the updated number back.
+6. Process 0 receives and displays the number.
+7. Repeat until the number reaches 10.
+8. Finalize the MPI environment.
