@@ -1,0 +1,8 @@
+Ping Pong Program Output
+
+The program runs with two MPI processes.
+Process 0 sends a number to Process 1.
+Process 1 increments the received number.
+Process 0 receives and displays the updated number.
+The output displays numbers from 1 to 10.
+This confirms successful point-to-point communication.
