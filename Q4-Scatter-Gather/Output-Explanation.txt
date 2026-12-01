@@ -1,0 +1,9 @@
+Scatter Gather Program Output
+
+The program runs with four MPI processes.
+Process 0 initializes sixteen integers.
+Scatter distributes four integers to each process.
+Each process doubles its assigned values.
+Gather collects all updated values at Process 0.
+The final output contains sixteen doubled values.
+This confirms successful collective communication.
