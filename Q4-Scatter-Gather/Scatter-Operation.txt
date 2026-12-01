@@ -1,0 +1,2 @@
+Scatter Operation
+Scatter distributes portions of an array from the root process.
