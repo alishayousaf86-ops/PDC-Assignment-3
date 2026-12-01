@@ -1,0 +1,7 @@
+Cluster and Multicore Execution
+
+Multicore execution runs multiple processes on one computer.
+Cluster execution uses multiple connected computers.
+MPI allows processes to communicate by sending messages.
+MPJ Express supports MPI-style programming in Java.
+Network configuration is required for multi-machine execution.
