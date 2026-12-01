@@ -1,0 +1,12 @@
+MPJ Express Device Drivers
+
+1. niodev:
+Uses Java NIO for communication between processes.
+
+2. hybdev:
+Supports hybrid communication using MPJ Express.
+
+3. native:
+Uses native MPI libraries for communication.
+
+Device drivers control how MPI processes communicate.
