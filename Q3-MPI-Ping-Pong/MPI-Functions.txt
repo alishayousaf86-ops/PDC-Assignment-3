@@ -1,0 +1,8 @@
+MPI Functions Used in Ping Pong
+
+MPI.Init initializes the MPI environment.
+MPI.COMM_WORLD.Rank returns the process rank.
+MPI.COMM_WORLD.Send sends data to another process.
+MPI.COMM_WORLD.Recv receives data from another process.
+MPI.INT specifies the integer datatype.
+MPI.Finalize ends the MPI environment.
