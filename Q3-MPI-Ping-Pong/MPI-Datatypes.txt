@@ -1,0 +1,3 @@
+MPI Datatypes
+MPI.INT represents integer data.
+Datatypes describe the type of data exchanged.
