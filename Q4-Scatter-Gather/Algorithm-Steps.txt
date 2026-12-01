@@ -1,0 +1,10 @@
+Scatter Gather Algorithm
+
+1. Initialize the MPI environment.
+2. Get the rank of each process.
+3. Process 0 initializes an array of 16 integers.
+4. Scatter distributes four integers to each process.
+5. Each process doubles its received integers.
+6. Gather collects the updated values at Process 0.
+7. Process 0 displays the final array.
+8. Finalize the MPI environment.
