@@ -1,0 +1,11 @@
+Q3 MPI Ping Pong Program
+
+MPI.Init initializes the MPI environment.
+Rank identifies each process.
+Process 0 sends and receives numbers.
+Process 1 increments each received number.
+Send transfers data between processes.
+Recv receives data from another process.
+MPI.Finalize ends the MPI environment.
+
+The program was tested with two processes.
