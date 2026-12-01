@@ -1,0 +1,10 @@
+Basic Debugging Workflow in Eclipse
+
+1. Open the Java project in Eclipse.
+2. Open the required Java source file.
+3. Set a breakpoint in the left margin.
+4. Select Debug As to start debugging.
+5. Use Step Over to execute the next line.
+6. Use Step Into to enter a method.
+7. Inspect variables in the Variables view.
+8. Use Resume to continue execution.
