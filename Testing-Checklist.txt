@@ -1,0 +1,9 @@
+Assignment Testing Checklist
+
+Q1: Verify Eclipse project setup.
+Q2: Verify MPJ Express multicore execution.
+Q3: Run PingPong with two processes.
+Q4: Run ScatterGather with four processes.
+Check Java source files for compilation errors.
+Verify program outputs.
+Save screenshots of code and execution results.
