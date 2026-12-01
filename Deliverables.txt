@@ -1,0 +1,5 @@
+Assignment Deliverables
+Q1: Eclipse setup and debugging.
+Q2: MPJ Express execution.
+Q3: Ping Pong communication.
+Q4: Scatter and Gather communication.
