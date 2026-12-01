@@ -1,1 +1,10 @@
-MPJ Express multicore execution tested using four processes. 
+MPJ Express 0.44 multicore execution was tested successfully.
+
+PingPong program:
+mpjrun.bat -np 2 -dev multicore -cp bin PingPong
+
+ScatterGather program:
+mpjrun.bat -np 4 -dev multicore -cp bin ScatterGather
+
+PingPong output showed numbers from 1 to 10.
+ScatterGather output showed doubled values from 2 to 32.
