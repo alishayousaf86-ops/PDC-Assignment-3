@@ -1,36 +1,16 @@
-\# PDC Assignment 3
+Eclipse Debugging Notes
 
 
 
-This repository contains practical work for Parallel and Distributed Computing.
+1\. Open the Java project in Eclipse.
 
+2\. Set breakpoints by clicking beside a code line.
 
+3\. Use Step Into to enter a method.
 
-\## Questions
+4\. Use Step Over to execute the current line.
 
-\- Q1: IDE Setup and Debugging
+5\. Use Step Return to exit the current method.
 
-\- Q2: Cluster Execution
-
-\- Q3: MPI Ping Pong Communication
-
-\- Q4: MPI Scatter and Gather
-
-
-
-\## Technologies
-
-\- Java
-
-\- Eclipse IDE
-
-\- MPJ Express 0.44
-
-\- Git and GitHub
-
-
-
-\## Author
-
-PDC Assignment 3
+6\. Observe variable values in the Debug perspective.
 
