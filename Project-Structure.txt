@@ -1,0 +1,8 @@
+PDC Assignment 3 Project Structure
+
+Q1-IDE-Debugging contains Eclipse setup and debugging notes.
+Q2-Cluster-Execution contains MPJ Express execution notes.
+Q3-MPI-Ping-Pong contains the point-to-point MPI program.
+Q4-Scatter-Gather contains the collective communication program.
+README.md provides the project overview.
+Testing-Checklist.txt contains verification steps.
