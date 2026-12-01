@@ -1,0 +1,8 @@
+MPI Functions Used in Scatter Gather
+
+MPI.Init initializes the MPI environment.
+MPI.COMM_WORLD.Rank returns the process rank.
+MPI.COMM_WORLD.Scatter distributes data from the root.
+MPI.COMM_WORLD.Gather collects data at the root.
+MPI.INT specifies the integer datatype.
+MPI.Finalize ends the MPI environment.
