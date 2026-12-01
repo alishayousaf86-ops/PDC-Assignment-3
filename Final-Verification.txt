@@ -1,0 +1,4 @@
+Final Repository Verification
+Verify assignment folders and Java source files.
+Verify documentation and execution screenshots.
+Verify GitHub repository updates.
