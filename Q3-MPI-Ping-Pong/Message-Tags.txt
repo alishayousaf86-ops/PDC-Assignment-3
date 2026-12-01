@@ -1,0 +1,3 @@
+Message Tags
+Message tags identify different messages.
+Sender and receiver use matching tags.
