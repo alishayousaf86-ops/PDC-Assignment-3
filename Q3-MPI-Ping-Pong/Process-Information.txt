@@ -1,0 +1,3 @@
+MPI Process Information
+Each MPI process has a unique rank.
+Rank zero is commonly used as the root process.
