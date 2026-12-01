@@ -1,0 +1,2 @@
+Gather Operation
+Gather collects data from all processes at the root.
