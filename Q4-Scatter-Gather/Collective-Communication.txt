@@ -1,0 +1,8 @@
+MPI Collective Communication
+
+Collective communication involves all processes in a communicator.
+Scatter distributes data from the root process.
+Gather collects data from all processes at the root.
+Each process receives four integers in this assignment.
+Each integer is multiplied by two.
+The root process displays the final result.
