@@ -1,0 +1,9 @@
+Eclipse Project Setup
+
+1. Install Java Development Kit.
+2. Install Eclipse IDE.
+3. Create a Java project.
+4. Add the MPJ Express library.
+5. Create Java classes for MPI programs.
+6. Build the project and resolve errors.
+7. Run programs using MPJ Express.
